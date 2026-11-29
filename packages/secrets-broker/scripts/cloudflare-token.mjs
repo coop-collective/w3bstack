@@ -17,7 +17,7 @@ export function bootstrapTokenUrl(workerName) {
     { key: 'account_api_tokens', type: 'edit' },
     { key: 'zone', type: 'read' },
   ]));
-  url.searchParams.set('name', `Kitbash setup ${workerName}`);
+  url.searchParams.set('name', `w3bstack setup ${workerName}`);
   return url.href;
 }
 

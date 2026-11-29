@@ -4,7 +4,7 @@ The change-boundary review questions are adapted from Caldo's `untangle-codebase
 https://github.com/caldoai/skills/blob/f3cf47774975a7d9fca45730babf4ff7ad765ada/skills/untangle-codebase/SKILL.md
 
 Upstream revision: `f3cf47774975a7d9fca45730babf4ff7ad765ada`.
-Kitbash adapts the diagnostic categories and decision-log approach, retaining its own scoped review,
+w3bstack adapts the diagnostic categories and decision-log approach, retaining its own scoped review,
 verification and stopping rules. The upstream MIT notice follows.
 
 MIT License
