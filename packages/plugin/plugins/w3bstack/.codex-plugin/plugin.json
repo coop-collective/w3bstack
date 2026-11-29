@@ -1,6 +1,6 @@
 {
   "name": "kit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Bootstrap projects with blocks and Git hosting; verify features and manage secrets through a metadata-only broker.",
   "author": {
     "name": "Xava Labs"
